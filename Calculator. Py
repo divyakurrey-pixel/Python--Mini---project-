@@ -1,0 +1,53 @@
+# Simple Calculator in Python
+
+def add(x, y):
+    return x + y
+
+def subtract(x, y):
+    return x - y
+
+def multiply(x, y):
+    return x * y
+
+def divide(x, y):
+    if y != 0:
+        return x / y
+    else:
+        return "Error! Division by zero."
+
+print("Select operation: +  -  *  /")
+choice = input("Enter choice: ")
+
+a = float(input("Enter first number: "))
+b = float(input("Enter second number: "))
+
+if choice == '+':
+    print("Result:", add(a, b))
+elif choice == '-':
+    print("Result:", subtract(a, b))
+elif choice == '*':
+    print("Result:", multiply(a, b))
+elif choice == '/':
+    print("Result:", divide(a, b))
+else:
+    print("Invalid Input") Python--Mini---project-
+
+🖥️ Sample Run (Output)
+
+Select operation: +  -  *  /
+Enter choice: +
+Enter first number: 10
+Enter second number: 5
+Result: 15.0
+
+Select operation: +  -  *  /
+Enter choice: /
+Enter first number: 12
+Enter second number: 4
+Result: 3.0
+
+Select operation: +  -  *  /
+Enter choice: /
+Enter first number: 8
+Enter second number: 0
+Result: Error! Division by zero.
